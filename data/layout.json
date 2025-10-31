@@ -1,0 +1,3127 @@
+{
+  "pages": [
+    {
+      "image": "data\\modele_pages\\modele_page1.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 1
+    },
+    {
+      "image": "data\\modele_pages\\modele_page2.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 270,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 2
+    },
+    {
+      "image": "data\\modele_pages\\modele_page3.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 912,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 1066,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1219,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1373,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 272,
+          "cy": 1913,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 272,
+          "cy": 2067,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 272,
+          "cy": 2220,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 272,
+          "cy": 2374,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 3
+    },
+    {
+      "image": "data\\modele_pages\\modele_page4.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 4
+    },
+    {
+      "image": "data\\modele_pages\\modele_page5.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 695,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 848,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1002,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1155,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 272,
+          "cy": 1686,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 272,
+          "cy": 1839,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 272,
+          "cy": 1993,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 272,
+          "cy": 2146,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 272,
+          "cy": 2678,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 272,
+          "cy": 2831,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 272,
+          "cy": 2985,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 272,
+          "cy": 3138,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 5
+    },
+    {
+      "image": "data\\modele_pages\\modele_page6.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 6
+    },
+    {
+      "image": "data\\modele_pages\\modele_page7.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 696,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 850,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1004,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1157,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 272,
+          "cy": 1692,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 272,
+          "cy": 1845,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 272,
+          "cy": 1999,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 272,
+          "cy": 2152,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 272,
+          "cy": 2693,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 272,
+          "cy": 2846,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 272,
+          "cy": 3000,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 272,
+          "cy": 3153,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 7
+    },
+    {
+      "image": "data\\modele_pages\\modele_page8.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 270,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 8
+    },
+    {
+      "image": "data\\modele_pages\\modele_page9.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 9
+    },
+    {
+      "image": "data\\modele_pages\\modele_page10.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 10
+    },
+    {
+      "image": "data\\modele_pages\\modele_page11.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 11
+    },
+    {
+      "image": "data\\modele_pages\\modele_page12.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 12
+    },
+    {
+      "image": "data\\modele_pages\\modele_page13.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 13
+    },
+    {
+      "image": "data\\modele_pages\\modele_page14.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 14
+    },
+    {
+      "image": "data\\modele_pages\\modele_page15.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 15
+    },
+    {
+      "image": "data\\modele_pages\\modele_page16.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 16
+    },
+    {
+      "image": "data\\modele_pages\\modele_page17.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 17
+    },
+    {
+      "image": "data\\modele_pages\\modele_page18.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 471,
+          "cy": 702,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 472,
+          "cy": 844,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 472,
+          "cy": 985,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 471,
+          "cy": 1127,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 471,
+          "cy": 1729,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 472,
+          "cy": 1871,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 471,
+          "cy": 2013,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 472,
+          "cy": 2155,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 471,
+          "cy": 2757,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 472,
+          "cy": 2899,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 472,
+          "cy": 3041,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 471,
+          "cy": 3182,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 18
+    },
+    {
+      "image": "data\\modele_pages\\modele_page19.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 471,
+          "cy": 699,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 472,
+          "cy": 841,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 472,
+          "cy": 983,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 471,
+          "cy": 1124,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 472,
+          "cy": 1727,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 472,
+          "cy": 1868,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 471,
+          "cy": 2010,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 472,
+          "cy": 2152,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 472,
+          "cy": 2754,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 471,
+          "cy": 2896,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 472,
+          "cy": 3038,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 471,
+          "cy": 3179,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 270,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 19
+    },
+    {
+      "image": "data\\modele_pages\\modele_page20.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 472,
+          "cy": 731,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 471,
+          "cy": 872,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 471,
+          "cy": 1014,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 472,
+          "cy": 1156,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 471,
+          "cy": 1758,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 472,
+          "cy": 1900,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 472,
+          "cy": 2042,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 471,
+          "cy": 2183,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 20
+    },
+    {
+      "image": "data\\modele_pages\\modele_page21.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 180,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 21
+    },
+    {
+      "image": "data\\modele_pages\\modele_page22.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 22
+    },
+    {
+      "image": "data\\modele_pages\\modele_page23.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 23
+    },
+    {
+      "image": "data\\modele_pages\\modele_page24.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 24
+    },
+    {
+      "image": "data\\modele_pages\\modele_page25.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 25
+    },
+    {
+      "image": "data\\modele_pages\\modele_page26.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 913,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 1066,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1220,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1373,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 272,
+          "cy": 1914,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 272,
+          "cy": 2067,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 272,
+          "cy": 2221,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 272,
+          "cy": 2374,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 26
+    },
+    {
+      "image": "data\\modele_pages\\modele_page27.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 696,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 850,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1004,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1157,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 272,
+          "cy": 1688,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 272,
+          "cy": 1841,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 272,
+          "cy": 1995,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 272,
+          "cy": 2148,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 272,
+          "cy": 2679,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 272,
+          "cy": 2833,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 272,
+          "cy": 2986,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 272,
+          "cy": 3140,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 27
+    },
+    {
+      "image": "data\\modele_pages\\modele_page28.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 272,
+          "cy": 699,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 272,
+          "cy": 853,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 272,
+          "cy": 1006,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 272,
+          "cy": 1160,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 28
+    },
+    {
+      "image": "data\\modele_pages\\modele_page29.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 911,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 1053,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 1195,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1337,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1833,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1974,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 2116,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 2258,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2754,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2896,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 3037,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 3179,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 29
+    },
+    {
+      "image": "data\\modele_pages\\modele_page30.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 590,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 731,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 873,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1015,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 30
+    },
+    {
+      "image": "data\\modele_pages\\modele_page31.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 291,
+          "cy": 734,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 291,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 292,
+          "cy": 1024,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 292,
+          "cy": 1160,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 292,
+          "cy": 1777,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1918,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 291,
+          "cy": 2057,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 291,
+          "cy": 2190,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 294,
+          "cy": 2808,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 294,
+          "cy": 2944,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 294,
+          "cy": 3080,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 294,
+          "cy": 3216,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2129,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 31
+    },
+    {
+      "image": "data\\modele_pages\\modele_page32.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 291,
+          "cy": 734,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 291,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 292,
+          "cy": 1024,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 292,
+          "cy": 1160,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 292,
+          "cy": 1777,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1918,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 291,
+          "cy": 2057,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 291,
+          "cy": 2190,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 294,
+          "cy": 2808,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 294,
+          "cy": 2944,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 294,
+          "cy": 3080,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 294,
+          "cy": 3216,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 32
+    },
+    {
+      "image": "data\\modele_pages\\modele_page33.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 291,
+          "cy": 734,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 291,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 292,
+          "cy": 1024,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 292,
+          "cy": 1160,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 292,
+          "cy": 1777,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1918,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 291,
+          "cy": 2057,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 291,
+          "cy": 2190,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 33
+    },
+    {
+      "image": "data\\modele_pages\\modele_page34.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 34
+    },
+    {
+      "image": "data\\modele_pages\\modele_page35.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 35
+    },
+    {
+      "image": "data\\modele_pages\\modele_page36.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 36
+    },
+    {
+      "image": "data\\modele_pages\\modele_page37.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 37
+    },
+    {
+      "image": "data\\modele_pages\\modele_page38.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 38
+    },
+    {
+      "image": "data\\modele_pages\\modele_page39.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 39
+    },
+    {
+      "image": "data\\modele_pages\\modele_page40.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 40
+    },
+    {
+      "image": "data\\modele_pages\\modele_page41.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 41
+    },
+    {
+      "image": "data\\modele_pages\\modele_page42.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 42
+    },
+    {
+      "image": "data\\modele_pages\\modele_page43.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 43
+    },
+    {
+      "image": "data\\modele_pages\\modele_page44.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 44
+    },
+    {
+      "image": "data\\modele_pages\\modele_page45.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 45
+    },
+    {
+      "image": "data\\modele_pages\\modele_page46.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 46
+    },
+    {
+      "image": "data\\modele_pages\\modele_page47.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 47
+    },
+    {
+      "image": "data\\modele_pages\\modele_page48.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 48
+    },
+    {
+      "image": "data\\modele_pages\\modele_page49.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 49
+    },
+    {
+      "image": "data\\modele_pages\\modele_page50.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 50
+    },
+    {
+      "image": "data\\modele_pages\\modele_page51.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 51
+    },
+    {
+      "image": "data\\modele_pages\\modele_page52.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 52
+    },
+    {
+      "image": "data\\modele_pages\\modele_page53.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 53
+    },
+    {
+      "image": "data\\modele_pages\\modele_page54.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 54
+    },
+    {
+      "image": "data\\modele_pages\\modele_page55.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 911,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 1053,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 1195,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1337,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1833,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1974,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 2116,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 2258,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2754,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2896,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 3037,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 3179,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 55
+    },
+    {
+      "image": "data\\modele_pages\\modele_page56.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 591,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 733,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 874,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1016,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 56
+    },
+    {
+      "image": "data\\modele_pages\\modele_page57.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 920,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 1062,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 1204,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1345,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1842,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1983,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 2125,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 2267,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2763,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2905,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 3046,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 3188,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 57
+    },
+    {
+      "image": "data\\modele_pages\\modele_page58.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 595,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 879,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1021,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1517,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1658,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 1800,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 1942,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2438,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2580,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 2721,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 2863,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 269,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 58
+    },
+    {
+      "image": "data\\modele_pages\\modele_page59.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 595,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 879,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1021,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1517,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1658,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 1800,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 1942,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 59
+    },
+    {
+      "image": "data\\modele_pages\\modele_page60.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 914,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 1056,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 1198,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1340,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1836,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1977,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 2119,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 2261,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2757,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2899,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 3040,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 3182,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 60
+    },
+    {
+      "image": "data\\modele_pages\\modele_page61.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 595,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 879,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1021,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1517,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1658,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 1800,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 1942,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 310,
+          "cy": 2438,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 310,
+          "cy": 2580,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 310,
+          "cy": 2721,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 310,
+          "cy": 2863,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 61
+    },
+    {
+      "image": "data\\modele_pages\\modele_page62.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 310,
+          "cy": 595,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 310,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 310,
+          "cy": 879,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 310,
+          "cy": 1021,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 310,
+          "cy": 1517,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 310,
+          "cy": 1658,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 310,
+          "cy": 1800,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 310,
+          "cy": 1942,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 62
+    },
+    {
+      "image": "data\\modele_pages\\modele_page63.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 296,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 293,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 293,
+          "cy": 1023,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 293,
+          "cy": 1159,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 293,
+          "cy": 1776,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 293,
+          "cy": 1918,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 293,
+          "cy": 2057,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 293,
+          "cy": 2190,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 296,
+          "cy": 2808,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 296,
+          "cy": 2944,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 296,
+          "cy": 3080,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 296,
+          "cy": 3215,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 176,
+          "y": 268,
+          "w": 2128,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 63
+    },
+    {
+      "image": "data\\modele_pages\\modele_page64.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 287,
+          "cy": 737,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 292,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 291,
+          "cy": 1026,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 291,
+          "cy": 1162,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 291,
+          "cy": 1779,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1921,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 292,
+          "cy": 2060,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 292,
+          "cy": 2193,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 294,
+          "cy": 2811,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 294,
+          "cy": 2947,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 294,
+          "cy": 3082,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 294,
+          "cy": 3218,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 64
+    },
+    {
+      "image": "data\\modele_pages\\modele_page65.jpg",
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 291,
+          "cy": 739,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 291,
+          "cy": 887,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 291,
+          "cy": 1026,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 292,
+          "cy": 1162,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 292,
+          "cy": 1779,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1920,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 291,
+          "cy": 2059,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 291,
+          "cy": 2192,
+          "type": "omr_center"
+        }
+      ],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 65
+    },
+    {
+      "image": "data\\modele_pages\\modele_page66.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 66
+    },
+    {
+      "image": "data\\modele_pages\\modele_page67.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 67
+    },
+    {
+      "image": "data\\modele_pages\\modele_page68.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 68
+    },
+    {
+      "image": "data\\modele_pages\\modele_page69.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 269,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 69
+    },
+    {
+      "image": "data\\modele_pages\\modele_page70.jpg",
+      "centers": [],
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2127,
+          "h": 60
+        },
+        "bottom_number": {
+          "x": 363,
+          "y": 3385,
+          "w": 61,
+          "h": 4
+        }
+      },
+      "index": 70
+    }
+  ]
+}
