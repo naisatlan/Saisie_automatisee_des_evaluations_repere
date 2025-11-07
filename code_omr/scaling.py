@@ -4,7 +4,7 @@ import json
 import cv2
 import numpy as np
 from pathlib import Path
-
+import os
 
 def _order_quad_tl_tr_br_bl(pts: np.ndarray) -> np.ndarray:
     pts = pts.astype(np.float32)
@@ -112,7 +112,6 @@ def scale_align_scan_to_template(scan_jpg: str,
     bx, by, bw, bh = (tpl["bottom_number"]["x"], tpl["bottom_number"]["y"],
                     tpl["bottom_number"]["w"], tpl["bottom_number"]["h"])
 
-    #scan = cv2.imread(scan_jpg)
     scan = cv2.imdecode(np.fromfile(scan_jpg, np.uint8), cv2.IMREAD_UNCHANGED)
     
     if scan is None:
@@ -163,11 +162,12 @@ def scale_align_scan_to_template(scan_jpg: str,
 
 
 def debug_draw_mark(img_path: str, debug_path):
-    #bgr = cv2.imread(img_path)
     bgr= cv2.imdecode(np.fromfile(img_path, np.uint8), cv2.IMREAD_UNCHANGED)
     bar = detect_gray_bar(bgr)
     num = detect_bottom_number(bgr)
     dbg = bgr.copy()
     cv2.polylines(dbg, [bar.reshape(-1,1,2).astype(np.int32)], True, (0,0,255), 2)
     cv2.polylines(dbg, [num.reshape(-1,1,2).astype(np.int32)], True, (255,0,0), 2)
-    cv2.imwrite("debug_bar_and_number.jpg", debug_path)
+
+    out_file = os.path.join(debug_path, "debug_bar_and_number.jpg")
+    cv2.imwrite(out_file, dbg)

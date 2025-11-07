@@ -4,21 +4,8 @@ import fitz
 from pathlib import Path
 from .omr import extract_questions
 
-"""def export_csv(results, path="data/résultats.csv"):
-    with open(path, "w", newline="") as f:
-        writer = csv.writer(f)
-        headers = ["fichier", "Q1", "Q2", "Q3"]
-        writer.writerow(headers)
-        for r in results:
-            row = [r["fichier"], r["Q1"], r["Q2"], r["Q3"]]
-            writer.writerow(row)"""
-
-
-import fitz
-from pathlib import Path
 
 def import_file(pdf_file, jpg_file, page_index=0):
-    """Extrait une seule page du PDF en JPEG (par défaut la 5e page index=4)."""
     doc = fitz.open(pdf_file)
     page = doc[page_index]
     pix = page.get_pixmap(dpi=300)
@@ -27,10 +14,6 @@ def import_file(pdf_file, jpg_file, page_index=0):
 
 
 def import_pdf_pages(pdf_file, out_dir):
-    """
-    Extrait TOUTES les pages d'un PDF en JPEG dans out_dir.
-    Renvoie la liste des chemins d'images générés.
-    """
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     doc = fitz.open(pdf_file)
@@ -58,3 +41,26 @@ def export_csv(results, layout, path="data/résultats.csv"):
             row = [r.get("fichier", "")]
             row.extend([r.get(q, "") for q in questions])
             writer.writerow(row)
+
+import csv
+from pathlib import Path
+
+def export_csv_generic(results, path="data/resultats_ocr.csv"):
+    if not results:
+        print("⚠️ Aucun résultat à exporter.")
+        return
+
+    # Récupère toutes les colonnes possibles
+    all_keys = sorted(set(k for r in results for k in r.keys()))
+    fieldnames = ["fichier"] + [k for k in all_keys if k != "fichier"]
+
+    out_path = Path(path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    with open(out_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(results)
+
+    print(f"✅ Fichier CSV créé : {out_path}")
+    print(f"Colonnes : {', '.join(fieldnames)}")

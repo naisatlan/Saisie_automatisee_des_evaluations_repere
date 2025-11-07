@@ -3,3 +3,6 @@ PyMuPDF
 Pillow
 matplotlib
 pytest
+Pathlib2
+coverage
+pytesseract
