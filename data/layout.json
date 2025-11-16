@@ -2,7 +2,7 @@
   "pages": [
     {
       "image": "data\\modele_pages\\modele_page1.jpg",
-      "centers": [],
+      "index": 1,
       "template": {
         "size": {
           "width": 2481,
@@ -15,17 +15,16 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
-      },
-      "index": 1
+      }
     },
     {
       "image": "data\\modele_pages\\modele_page2.jpg",
-      "centers": [],
+      "index": 2,
       "template": {
         "size": {
           "width": 2481,
@@ -38,16 +37,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
-      },
-      "index": 2
+      }
     },
     {
       "image": "data\\modele_pages\\modele_page3.jpg",
+      "index": 3,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
@@ -97,30 +114,11 @@
           "cy": 2374,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 3
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page4.jpg",
-      "centers": [],
+      "index": 4,
       "template": {
         "size": {
           "width": 2481,
@@ -133,16 +131,35 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 4
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page5.jpg",
+      "index": 5,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
@@ -189,7 +206,7 @@
         {
           "id": "Q2_D",
           "cx": 272,
-          "cy": 2146,
+          "cy": 2147,
           "type": "omr_center"
         },
         {
@@ -216,30 +233,11 @@
           "cy": 3138,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 5
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page6.jpg",
-      "centers": [],
+      "index": 6,
       "template": {
         "size": {
           "width": 2481,
@@ -252,21 +250,40 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 6
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page7.jpg",
+      "index": 7,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
           "cx": 272,
-          "cy": 696,
+          "cy": 697,
           "type": "omr_center"
         },
         {
@@ -335,30 +352,11 @@
           "cy": 3153,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 7
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page8.jpg",
-      "centers": [],
+      "index": 8,
       "template": {
         "size": {
           "width": 2481,
@@ -371,17 +369,16 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
-      },
-      "index": 8
+      }
     },
     {
       "image": "data\\modele_pages\\modele_page9.jpg",
-      "centers": [],
+      "index": 9,
       "template": {
         "size": {
           "width": 2481,
@@ -394,17 +391,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 9
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page10.jpg",
-      "centers": [],
+      "index": 10,
       "template": {
         "size": {
           "width": 2481,
@@ -417,17 +414,98 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 10
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 480,
+          "y": 466,
+          "w": 355,
+          "h": 308,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1425,
+          "y": 466,
+          "w": 355,
+          "h": 308,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 480,
+          "y": 999,
+          "w": 355,
+          "h": 308,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1425,
+          "y": 999,
+          "w": 355,
+          "h": 307,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_5",
+          "x": 480,
+          "y": 1531,
+          "w": 355,
+          "h": 308,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_6",
+          "x": 1425,
+          "y": 1531,
+          "w": 355,
+          "h": 307,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_7",
+          "x": 480,
+          "y": 2064,
+          "w": 355,
+          "h": 307,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_8",
+          "x": 1425,
+          "y": 2064,
+          "w": 355,
+          "h": 307,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_9",
+          "x": 480,
+          "y": 2596,
+          "w": 353,
+          "h": 308,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_10",
+          "x": 1425,
+          "y": 2596,
+          "w": 355,
+          "h": 308,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page11.jpg",
-      "centers": [],
+      "index": 11,
       "template": {
         "size": {
           "width": 2481,
@@ -440,17 +518,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 11
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page12.jpg",
-      "centers": [],
+      "index": 12,
       "template": {
         "size": {
           "width": 2481,
@@ -463,17 +541,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 12
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page13.jpg",
-      "centers": [],
+      "index": 13,
       "template": {
         "size": {
           "width": 2481,
@@ -486,17 +564,26 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 13
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1086,
+          "y": 645,
+          "w": 313,
+          "h": 212,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page14.jpg",
-      "centers": [],
+      "index": 14,
       "template": {
         "size": {
           "width": 2481,
@@ -509,17 +596,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 14
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1106,
+          "y": 665,
+          "w": 272,
+          "h": 190,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1108,
+          "y": 2240,
+          "w": 265,
+          "h": 184,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page15.jpg",
-      "centers": [],
+      "index": 15,
       "template": {
         "size": {
           "width": 2481,
@@ -532,17 +636,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 15
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 854,
+          "y": 571,
+          "w": 272,
+          "h": 184,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1111,
+          "y": 2270,
+          "w": 261,
+          "h": 176,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page16.jpg",
-      "centers": [],
+      "index": 16,
       "template": {
         "size": {
           "width": 2481,
@@ -555,17 +676,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 16
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1085,
+          "y": 687,
+          "w": 260,
+          "h": 179,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 894,
+          "y": 2176,
+          "w": 265,
+          "h": 179,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page17.jpg",
-      "centers": [],
+      "index": 17,
       "template": {
         "size": {
           "width": 2481,
@@ -578,20 +716,80 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 17
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 381,
+          "y": 1059,
+          "w": 652,
+          "h": 239,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1444,
+          "y": 1099,
+          "w": 655,
+          "h": 201,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 381,
+          "y": 1995,
+          "w": 655,
+          "h": 202,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1444,
+          "y": 1998,
+          "w": 655,
+          "h": 199,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_5",
+          "x": 382,
+          "y": 2852,
+          "w": 654,
+          "h": 243,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page18.jpg",
+      "index": 18,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
-          "cx": 471,
+          "cx": 472,
           "cy": 702,
           "type": "omr_center"
         },
@@ -609,7 +807,7 @@
         },
         {
           "id": "Q1_D",
-          "cx": 471,
+          "cx": 472,
           "cy": 1127,
           "type": "omr_center"
         },
@@ -627,7 +825,7 @@
         },
         {
           "id": "Q2_C",
-          "cx": 471,
+          "cx": 472,
           "cy": 2013,
           "type": "omr_center"
         },
@@ -661,7 +859,11 @@
           "cy": 3182,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page19.jpg",
+      "index": 19,
       "template": {
         "size": {
           "width": 2481,
@@ -669,25 +871,21 @@
         },
         "gray_bar": {
           "x": 177,
-          "y": 268,
+          "y": 270,
           "w": 2126,
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 18
-    },
-    {
-      "image": "data\\modele_pages\\modele_page19.jpg",
       "centers": [
         {
           "id": "Q1_A",
-          "cx": 471,
+          "cx": 472,
           "cy": 699,
           "type": "omr_center"
         },
@@ -723,7 +921,7 @@
         },
         {
           "id": "Q2_C",
-          "cx": 471,
+          "cx": 472,
           "cy": 2010,
           "type": "omr_center"
         },
@@ -741,7 +939,7 @@
         },
         {
           "id": "Q3_B",
-          "cx": 471,
+          "cx": 472,
           "cy": 2896,
           "type": "omr_center"
         },
@@ -757,7 +955,11 @@
           "cy": 3179,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page20.jpg",
+      "index": 20,
       "template": {
         "size": {
           "width": 2481,
@@ -765,21 +967,17 @@
         },
         "gray_bar": {
           "x": 177,
-          "y": 270,
+          "y": 268,
           "w": 2126,
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 19
-    },
-    {
-      "image": "data\\modele_pages\\modele_page20.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -789,7 +987,7 @@
         },
         {
           "id": "Q1_B",
-          "cx": 471,
+          "cx": 472,
           "cy": 872,
           "type": "omr_center"
         },
@@ -802,12 +1000,12 @@
         {
           "id": "Q1_D",
           "cx": 472,
-          "cy": 1156,
+          "cy": 1154,
           "type": "omr_center"
         },
         {
           "id": "Q2_A",
-          "cx": 471,
+          "cx": 472,
           "cy": 1758,
           "type": "omr_center"
         },
@@ -829,30 +1027,11 @@
           "cy": 2183,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 20
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page21.jpg",
-      "centers": [],
+      "index": 21,
       "template": {
         "size": {
           "width": 2481,
@@ -865,17 +1044,114 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 21
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 180,
+          "y": 786,
+          "w": 386,
+          "h": 239,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 759,
+          "y": 786,
+          "w": 384,
+          "h": 233,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 1338,
+          "y": 786,
+          "w": 386,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1917,
+          "y": 786,
+          "w": 386,
+          "h": 239,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_5",
+          "x": 180,
+          "y": 1775,
+          "w": 386,
+          "h": 234,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_6",
+          "x": 759,
+          "y": 1775,
+          "w": 387,
+          "h": 239,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_7",
+          "x": 1338,
+          "y": 1775,
+          "w": 386,
+          "h": 234,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_8",
+          "x": 1917,
+          "y": 1775,
+          "w": 386,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_9",
+          "x": 182,
+          "y": 2763,
+          "w": 384,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_10",
+          "x": 760,
+          "y": 2763,
+          "w": 383,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_11",
+          "x": 1338,
+          "y": 2762,
+          "w": 382,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_12",
+          "x": 1916,
+          "y": 2763,
+          "w": 384,
+          "h": 238,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page22.jpg",
-      "centers": [],
+      "index": 22,
       "template": {
         "size": {
           "width": 2481,
@@ -888,17 +1164,50 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 22
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 177,
+          "y": 789,
+          "w": 383,
+          "h": 233,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 757,
+          "y": 789,
+          "w": 387,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 1337,
+          "y": 792,
+          "w": 386,
+          "h": 230,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1916,
+          "y": 789,
+          "w": 387,
+          "h": 233,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page23.jpg",
-      "centers": [],
+      "index": 23,
       "template": {
         "size": {
           "width": 2481,
@@ -911,17 +1220,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 23
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page24.jpg",
-      "centers": [],
+      "index": 24,
       "template": {
         "size": {
           "width": 2481,
@@ -934,17 +1243,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 24
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page25.jpg",
-      "centers": [],
+      "index": 25,
       "template": {
         "size": {
           "width": 2481,
@@ -957,16 +1266,35 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 25
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page26.jpg",
+      "index": 26,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
@@ -1016,7 +1344,11 @@
           "cy": 2374,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page27.jpg",
+      "index": 27,
       "template": {
         "size": {
           "width": 2481,
@@ -1029,21 +1361,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 26
-    },
-    {
-      "image": "data\\modele_pages\\modele_page27.jpg",
       "centers": [
         {
           "id": "Q1_A",
           "cx": 272,
-          "cy": 696,
+          "cy": 697,
           "type": "omr_center"
         },
         {
@@ -1112,7 +1440,11 @@
           "cy": 3140,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page28.jpg",
+      "index": 28,
       "template": {
         "size": {
           "width": 2481,
@@ -1125,16 +1457,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 27
-    },
-    {
-      "image": "data\\modele_pages\\modele_page28.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -1160,7 +1488,11 @@
           "cy": 1160,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page29.jpg",
+      "index": 29,
       "template": {
         "size": {
           "width": 2481,
@@ -1173,16 +1505,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 28
-    },
-    {
-      "image": "data\\modele_pages\\modele_page29.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -1256,7 +1584,11 @@
           "cy": 3179,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page30.jpg",
+      "index": 30,
       "template": {
         "size": {
           "width": 2481,
@@ -1269,16 +1601,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 29
-    },
-    {
-      "image": "data\\modele_pages\\modele_page30.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -1304,103 +1632,11 @@
           "cy": 1015,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 30
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page31.jpg",
-      "centers": [
-        {
-          "id": "Q1_A",
-          "cx": 291,
-          "cy": 734,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q1_B",
-          "cx": 291,
-          "cy": 885,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q1_C",
-          "cx": 292,
-          "cy": 1024,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q1_D",
-          "cx": 292,
-          "cy": 1160,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q2_A",
-          "cx": 292,
-          "cy": 1777,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q2_B",
-          "cx": 291,
-          "cy": 1918,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q2_C",
-          "cx": 291,
-          "cy": 2057,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q2_D",
-          "cx": 291,
-          "cy": 2190,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q3_A",
-          "cx": 294,
-          "cy": 2808,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q3_B",
-          "cx": 294,
-          "cy": 2944,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q3_C",
-          "cx": 294,
-          "cy": 3080,
-          "type": "omr_center"
-        },
-        {
-          "id": "Q3_D",
-          "cx": 294,
-          "cy": 3216,
-          "type": "omr_center"
-        }
-      ],
+      "index": 31,
       "template": {
         "size": {
           "width": 2481,
@@ -1413,16 +1649,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 31
-    },
-    {
-      "image": "data\\modele_pages\\modele_page32.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -1496,7 +1728,11 @@
           "cy": 3216,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page32.jpg",
+      "index": 32,
       "template": {
         "size": {
           "width": 2481,
@@ -1509,16 +1745,108 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 32
+      "centers": [
+        {
+          "id": "Q1_A",
+          "cx": 291,
+          "cy": 734,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_B",
+          "cx": 291,
+          "cy": 885,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_C",
+          "cx": 292,
+          "cy": 1024,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q1_D",
+          "cx": 292,
+          "cy": 1160,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_A",
+          "cx": 292,
+          "cy": 1777,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_B",
+          "cx": 291,
+          "cy": 1918,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_C",
+          "cx": 291,
+          "cy": 2057,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q2_D",
+          "cx": 291,
+          "cy": 2190,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_A",
+          "cx": 294,
+          "cy": 2808,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_B",
+          "cx": 294,
+          "cy": 2944,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_C",
+          "cx": 294,
+          "cy": 3080,
+          "type": "omr_center"
+        },
+        {
+          "id": "Q3_D",
+          "cx": 294,
+          "cy": 3216,
+          "type": "omr_center"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page33.jpg",
+      "index": 33,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
@@ -1568,30 +1896,11 @@
           "cy": 2190,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 33
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page34.jpg",
-      "centers": [],
+      "index": 34,
       "template": {
         "size": {
           "width": 2481,
@@ -1604,17 +1913,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 34
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page35.jpg",
-      "centers": [],
+      "index": 35,
       "template": {
         "size": {
           "width": 2481,
@@ -1627,17 +1936,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 35
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page36.jpg",
-      "centers": [],
+      "index": 36,
       "template": {
         "size": {
           "width": 2481,
@@ -1650,17 +1959,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 36
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page37.jpg",
-      "centers": [],
+      "index": 37,
       "template": {
         "size": {
           "width": 2481,
@@ -1673,17 +1982,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 37
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page38.jpg",
-      "centers": [],
+      "index": 38,
       "template": {
         "size": {
           "width": 2481,
@@ -1696,17 +2005,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 38
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page39.jpg",
-      "centers": [],
+      "index": 39,
       "template": {
         "size": {
           "width": 2481,
@@ -1719,17 +2028,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 39
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1105,
+          "y": 624,
+          "w": 272,
+          "h": 188,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1116,
+          "y": 2256,
+          "w": 272,
+          "h": 182,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page40.jpg",
-      "centers": [],
+      "index": 40,
       "template": {
         "size": {
           "width": 2481,
@@ -1742,17 +2068,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 40
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1427,
+          "y": 523,
+          "w": 272,
+          "h": 184,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1375,
+          "y": 2158,
+          "w": 273,
+          "h": 195,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page41.jpg",
-      "centers": [],
+      "index": 41,
       "template": {
         "size": {
           "width": 2481,
@@ -1765,17 +2108,34 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 41
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 1375,
+          "y": 522,
+          "w": 272,
+          "h": 190,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1291,
+          "y": 2176,
+          "w": 259,
+          "h": 182,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page42.jpg",
-      "centers": [],
+      "index": 42,
       "template": {
         "size": {
           "width": 2481,
@@ -1788,17 +2148,42 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 42
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 382,
+          "y": 1059,
+          "w": 654,
+          "h": 240,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 1445,
+          "y": 1058,
+          "w": 654,
+          "h": 241,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 381,
+          "y": 1960,
+          "w": 655,
+          "h": 237,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page43.jpg",
-      "centers": [],
+      "index": 43,
       "template": {
         "size": {
           "width": 2481,
@@ -1811,17 +2196,114 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 43
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 177,
+          "y": 786,
+          "w": 383,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 757,
+          "y": 786,
+          "w": 383,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 1336,
+          "y": 786,
+          "w": 387,
+          "h": 233,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1916,
+          "y": 786,
+          "w": 384,
+          "h": 233,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_5",
+          "x": 177,
+          "y": 1773,
+          "w": 387,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_6",
+          "x": 757,
+          "y": 1773,
+          "w": 386,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_7",
+          "x": 1337,
+          "y": 1773,
+          "w": 380,
+          "h": 236,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_8",
+          "x": 1916,
+          "y": 1775,
+          "w": 384,
+          "h": 234,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_9",
+          "x": 179,
+          "y": 2759,
+          "w": 376,
+          "h": 239,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_10",
+          "x": 758,
+          "y": 2760,
+          "w": 386,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_11",
+          "x": 1336,
+          "y": 2760,
+          "w": 384,
+          "h": 238,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_12",
+          "x": 1915,
+          "y": 2759,
+          "w": 387,
+          "h": 239,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page44.jpg",
-      "centers": [],
+      "index": 44,
       "template": {
         "size": {
           "width": 2481,
@@ -1834,17 +2316,50 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 44
+      "boxes": [
+        {
+          "id": "Box_1",
+          "x": 177,
+          "y": 844,
+          "w": 386,
+          "h": 229,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_2",
+          "x": 757,
+          "y": 844,
+          "w": 387,
+          "h": 235,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_3",
+          "x": 1337,
+          "y": 844,
+          "w": 386,
+          "h": 229,
+          "type": "numeric_box"
+        },
+        {
+          "id": "Box_4",
+          "x": 1916,
+          "y": 844,
+          "w": 387,
+          "h": 232,
+          "type": "numeric_box"
+        }
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page45.jpg",
-      "centers": [],
+      "index": 45,
       "template": {
         "size": {
           "width": 2481,
@@ -1857,17 +2372,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 45
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page46.jpg",
-      "centers": [],
+      "index": 46,
       "template": {
         "size": {
           "width": 2481,
@@ -1880,17 +2395,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 46
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page47.jpg",
-      "centers": [],
+      "index": 47,
       "template": {
         "size": {
           "width": 2481,
@@ -1903,17 +2418,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 47
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page48.jpg",
-      "centers": [],
+      "index": 48,
       "template": {
         "size": {
           "width": 2481,
@@ -1926,17 +2441,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 48
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page49.jpg",
-      "centers": [],
+      "index": 49,
       "template": {
         "size": {
           "width": 2481,
@@ -1949,17 +2464,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 49
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page50.jpg",
-      "centers": [],
+      "index": 50,
       "template": {
         "size": {
           "width": 2481,
@@ -1972,17 +2487,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 50
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page51.jpg",
-      "centers": [],
+      "index": 51,
       "template": {
         "size": {
           "width": 2481,
@@ -1995,17 +2510,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 51
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page52.jpg",
-      "centers": [],
+      "index": 52,
       "template": {
         "size": {
           "width": 2481,
@@ -2018,17 +2533,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 52
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page53.jpg",
-      "centers": [],
+      "index": 53,
       "template": {
         "size": {
           "width": 2481,
@@ -2041,17 +2556,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 53
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page54.jpg",
-      "centers": [],
+      "index": 54,
       "template": {
         "size": {
           "width": 2481,
@@ -2064,16 +2579,35 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 54
+      "boxes": []
     },
     {
       "image": "data\\modele_pages\\modele_page55.jpg",
+      "index": 55,
+      "template": {
+        "size": {
+          "width": 2481,
+          "height": 3508
+        },
+        "gray_bar": {
+          "x": 177,
+          "y": 268,
+          "w": 2126,
+          "h": 59
+        },
+        "bottom_number": {
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
+        }
+      },
       "centers": [
         {
           "id": "Q1_A",
@@ -2147,7 +2681,11 @@
           "cy": 3179,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page56.jpg",
+      "index": 56,
       "template": {
         "size": {
           "width": 2481,
@@ -2160,16 +2698,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 55
-    },
-    {
-      "image": "data\\modele_pages\\modele_page56.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2195,7 +2729,11 @@
           "cy": 1016,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page57.jpg",
+      "index": 57,
       "template": {
         "size": {
           "width": 2481,
@@ -2208,16 +2746,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 56
-    },
-    {
-      "image": "data\\modele_pages\\modele_page57.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2291,7 +2825,11 @@
           "cy": 3188,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page58.jpg",
+      "index": 58,
       "template": {
         "size": {
           "width": 2481,
@@ -2299,26 +2837,22 @@
         },
         "gray_bar": {
           "x": 177,
-          "y": 268,
+          "y": 269,
           "w": 2126,
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 57
-    },
-    {
-      "image": "data\\modele_pages\\modele_page58.jpg",
       "centers": [
         {
           "id": "Q1_A",
           "cx": 310,
-          "cy": 595,
+          "cy": 596,
           "type": "omr_center"
         },
         {
@@ -2387,7 +2921,11 @@
           "cy": 2863,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page59.jpg",
+      "index": 59,
       "template": {
         "size": {
           "width": 2481,
@@ -2395,21 +2933,17 @@
         },
         "gray_bar": {
           "x": 177,
-          "y": 269,
+          "y": 268,
           "w": 2126,
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 58
-    },
-    {
-      "image": "data\\modele_pages\\modele_page59.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2459,7 +2993,11 @@
           "cy": 1942,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page60.jpg",
+      "index": 60,
       "template": {
         "size": {
           "width": 2481,
@@ -2472,16 +3010,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 59
-    },
-    {
-      "image": "data\\modele_pages\\modele_page60.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2555,7 +3089,11 @@
           "cy": 3182,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page61.jpg",
+      "index": 61,
       "template": {
         "size": {
           "width": 2481,
@@ -2568,16 +3106,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 60
-    },
-    {
-      "image": "data\\modele_pages\\modele_page61.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2651,7 +3185,11 @@
           "cy": 2863,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page62.jpg",
+      "index": 62,
       "template": {
         "size": {
           "width": 2481,
@@ -2664,16 +3202,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 61
-    },
-    {
-      "image": "data\\modele_pages\\modele_page62.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2723,29 +3257,29 @@
           "cy": 1942,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page63.jpg",
+      "index": 63,
       "template": {
         "size": {
           "width": 2481,
           "height": 3508
         },
         "gray_bar": {
-          "x": 177,
+          "x": 176,
           "y": 268,
-          "w": 2126,
-          "h": 59
+          "w": 2128,
+          "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 62
-    },
-    {
-      "image": "data\\modele_pages\\modele_page63.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2819,29 +3353,29 @@
           "cy": 3215,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page64.jpg",
+      "index": 64,
       "template": {
         "size": {
           "width": 2481,
           "height": 3508
         },
         "gray_bar": {
-          "x": 176,
+          "x": 177,
           "y": 268,
-          "w": 2128,
-          "h": 59
+          "w": 2126,
+          "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 63
-    },
-    {
-      "image": "data\\modele_pages\\modele_page64.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2915,7 +3449,11 @@
           "cy": 3218,
           "type": "omr_center"
         }
-      ],
+      ]
+    },
+    {
+      "image": "data\\modele_pages\\modele_page65.jpg",
+      "index": 65,
       "template": {
         "size": {
           "width": 2481,
@@ -2928,16 +3466,12 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 64
-    },
-    {
-      "image": "data\\modele_pages\\modele_page65.jpg",
       "centers": [
         {
           "id": "Q1_A",
@@ -2971,8 +3505,8 @@
         },
         {
           "id": "Q2_B",
-          "cx": 291,
-          "cy": 1920,
+          "cx": 292,
+          "cy": 1921,
           "type": "omr_center"
         },
         {
@@ -2987,30 +3521,11 @@
           "cy": 2192,
           "type": "omr_center"
         }
-      ],
-      "template": {
-        "size": {
-          "width": 2481,
-          "height": 3508
-        },
-        "gray_bar": {
-          "x": 177,
-          "y": 268,
-          "w": 2126,
-          "h": 59
-        },
-        "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
-        }
-      },
-      "index": 65
+      ]
     },
     {
       "image": "data\\modele_pages\\modele_page66.jpg",
-      "centers": [],
+      "index": 66,
       "template": {
         "size": {
           "width": 2481,
@@ -3023,17 +3538,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 66
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page67.jpg",
-      "centers": [],
+      "index": 67,
       "template": {
         "size": {
           "width": 2481,
@@ -3046,17 +3561,17 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 67
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page68.jpg",
-      "centers": [],
+      "index": 68,
       "template": {
         "size": {
           "width": 2481,
@@ -3069,17 +3584,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 68
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page69.jpg",
-      "centers": [],
+      "index": 69,
       "template": {
         "size": {
           "width": 2481,
@@ -3092,17 +3607,17 @@
           "h": 59
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 69
+      "centers": []
     },
     {
       "image": "data\\modele_pages\\modele_page70.jpg",
-      "centers": [],
+      "index": 70,
       "template": {
         "size": {
           "width": 2481,
@@ -3115,13 +3630,13 @@
           "h": 60
         },
         "bottom_number": {
-          "x": 363,
-          "y": 3385,
-          "w": 61,
-          "h": 4
+          "x": 301,
+          "y": 3363,
+          "w": 123,
+          "h": 27
         }
       },
-      "index": 70
+      "centers": []
     }
   ]
 }

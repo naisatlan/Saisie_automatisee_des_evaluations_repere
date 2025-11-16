@@ -3,33 +3,7 @@ import fitz
 import pytest
 import cv2
 from pathlib import Path
-from code_omr.import_export import export_csv, import_file, import_pdf_pages
-
-
-def test_export_csv(tmp_path, make_layout_file):
-    data = [
-        {"fichier": "file1.pdf", "Q1": "A", "Q2": "B", "Q3": "C"},
-        {"fichier": "file2.pdf", "Q1": "D", "Q2": "E", "Q3": "F"},
-    ]
-    output = tmp_path / "resultats_test_export_csv.csv"
-    layout_path = make_layout_file(["Q1", "Q2", "Q3"])
-    export_csv(data, layout_path, path=str(output))
-
-    with open(output, newline="") as f:
-        lines = list(csv.reader(f))
-    assert lines[0] == ["fichier", "Q1", "Q2", "Q3"]
-    assert lines[1] == ["file1.pdf", "A", "B", "C"]
-    assert lines[2] == ["file2.pdf", "D", "E", "F"]
-
-
-def test_export_csv_empty(tmp_path, make_layout_file):
-    output = tmp_path / "resultats_test_export_csv_empty.csv"
-    layout_path = make_layout_file(["Q1", "Q2", "Q3"])
-    export_csv([], layout_path, path=str(output))
-
-    with open(output, newline="") as f:
-        lines = list(csv.reader(f))
-    assert lines == [["fichier", "Q1", "Q2", "Q3"]]
+from src.import_export import export_csv, import_file, import_pdf_pages, parse_eleve_and_page,natural_sort_ids,build_fields_from_layout
 
 
 def test_import_file(tmp_path):
@@ -78,3 +52,112 @@ def test_import_pdf(tmp_path):
         assert img_path.exists()
         img = cv2.imread(str(img_path))
         assert img is not None and img.shape[0] > 0 and img.shape[1] > 0
+
+
+def test_parse_eleve_and_page_eleve():
+    eleve_id, page_idx = parse_eleve_and_page("eleve1.pdf")
+    assert eleve_id == "eleve1"
+    assert page_idx is None
+
+
+def test_parse_eleve_and_page_eleve_and_page():
+    eleve_id, page_idx = parse_eleve_and_page("eleve1_page2.pdf")
+    assert eleve_id == "eleve1"
+    assert page_idx == 2
+
+
+def test_parse_eleve_and_page_eleve_and_invalid_page():
+    eleve_id, page_idx = parse_eleve_and_page("eleve1_pageX.pdf")
+    assert eleve_id == "eleve1"
+    assert page_idx is None
+
+def test_natural_sort_ids():
+    ids = ["Q1", "Q10", "Q2"]
+    result = natural_sort_ids(ids)
+    assert result == ["Q1", "Q2", "Q10"]
+
+def test_build_fields_from_layout_basic(make_layout_file):
+    layout_path = make_layout_file([
+        {
+            "centers": ["Q1_A", "Q1_B", "Q2_A"],
+            "boxes": ["B1", "B10", "B2"],
+        },
+        {
+            "centers": ["Q3_A"],
+            "boxes": [],
+        },
+    ])
+
+    fields = build_fields_from_layout(layout_path)
+    expected = [
+        ("P1_Q1", 1, "qcm", "Q1"),
+        ("P1_Q2", 1, "qcm", "Q2"),
+        ("P1_B1", 1, "box", "B1"),
+        ("P1_B2", 1, "box", "B2"),
+        ("P1_B10", 1, "box", "B10"),
+        ("P2_Q3", 2, "qcm", "Q3"),
+    ]
+    assert fields == expected
+
+def test_export_csv_with_ocr_and_omr(tmp_path, make_layout_file):
+    layout_path = make_layout_file([
+        {
+            "centers": ["Q1_A", "Q2_A"],
+            "boxes": ["B1", "B2"],
+        },
+        {
+            "centers": ["Q3_A"],
+            "boxes": ["B3"],
+        },
+    ])
+
+    ocr_results = [
+        {"fichier": "eleve1_page1.pdf", "B1": "foo", "B2": "bar"},
+        {"fichier": "eleve1_page2.pdf", "B3": "baz"},
+        {"fichier": "eleve2_page1.pdf", "B1": "x"},
+    ]
+
+    omr_results = [
+        {"fichier": "eleve1_page1.pdf", "Q1": "A", "Q2": "B"},
+        {"fichier": "eleve1_page2.pdf", "Q3": "C"},
+        {"fichier": "eleve2_page1.pdf", "Q1": "D"},
+    ]
+
+    out_csv = tmp_path / "resultats_par_eleve.csv"
+    export_csv(ocr_results, omr_results, layout_path, out_csv)
+
+    with open(out_csv, newline="", encoding="utf-8") as f:
+        rows = list(csv.reader(f))
+
+    assert rows[0] == [
+        "eleve_id",
+        "P1_Q1", "P1_Q2",
+        "P1_B1", "P1_B2",
+        "P2_Q3", "P2_B3",
+    ]
+
+    assert rows[1] == [
+        "eleve1",
+        "A", "B",
+        "foo", "bar",
+        "C", "baz",
+    ]
+
+    assert rows[2] == [
+        "eleve2",
+        "D", "",
+        "x", "",
+        "", "",
+    ]
+
+def test_export_csv_no_results(tmp_path, make_layout_file, capsys):
+    layout_path = make_layout_file([
+        {"centers": ["Q1_A"], "boxes": ["B1"]},
+    ])
+    out_csv = tmp_path / "resultats_vide.csv"
+
+    export_csv([], [], layout_path, out_csv)
+
+    captured = capsys.readouterr()
+    assert "Aucun résultat OCR/OMR à exporter." in captured.out
+    assert not out_csv.exists()

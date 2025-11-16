@@ -3,15 +3,25 @@ import pytest
 
 @pytest.fixture
 def make_layout_file(tmp_path):
-    def _make_layout_file(questions):
-        bboxes = []
-        for q in questions:
-            for opt in "ABCD":
-                bboxes.append({
-                    "id": f"{q}_{opt}", "x": 0, "y": 0, "w": 10, "h": 10, "type": "omr"
-                })
+    def _make_layout_file(spec):
         layout_path = tmp_path / "layout.json"
-        with open(layout_path, "w") as f:
-            json.dump({"bboxes": bboxes}, f)
+        if spec and isinstance(spec[0], str):
+            centers = []
+            for q in spec:
+                for o in "ABCD":
+                    centers.append({"id": f"{q}_{o}"})
+            with open(layout_path, "w", encoding="utf-8") as f:
+                json.dump({"centers": centers}, f)
+            return layout_path
+
+        pages = []
+        for page in spec:
+            centers = [{"id": cid} for cid in page.get("centers", [])]
+            boxes = [{"id": bid} for bid in page.get("boxes", [])]
+            pages.append({"centers": centers, "boxes": boxes})
+
+        with open(layout_path, "w", encoding="utf-8") as f:
+            json.dump({"pages": pages}, f)
         return layout_path
+
     return _make_layout_file

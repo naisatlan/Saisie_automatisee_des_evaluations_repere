@@ -4,8 +4,8 @@ import cv2
 import pytest
 from pathlib import Path
 
-from code_omr.scaling import _order_quad_tl_tr_br_bl, detect_bottom_number, detect_gray_bar, scale_align_scan_to_template, debug_draw_mark
-from code_omr.omr import find_box_center
+from src.scaling import _order_quad_tl_tr_br_bl, detect_bottom_number, detect_gray_bar, scale_align_scan_to_template, debug_draw_mark
+from src.detection import find_box_qcm
 
 @pytest.fixture
 def test_dir():
@@ -43,7 +43,7 @@ def test_detect_gray_bar(tmp_image):
 
     assert quad[:, 1].mean() < 0.25 * img.shape[0]
 
-def test_detect_gray_bar_no_contours(monkeypatch):
+def test_detect_gray_bar_no_contours():
     img = np.full((1000, 2000, 3), 255, np.uint8)
     quad = detect_gray_bar(img)
     expected = np.array([
@@ -72,7 +72,7 @@ def test_detect_bottom_number(tmp_image):
 
     assert quad[:, 1].mean() > 0.85 * img.shape[0]
 
-def test_detect_bottom_number_no_contours(monkeypatch):
+def test_detect_bottom_number_no_contours():
     img = np.full((1000, 1000, 3), 255, np.uint8)
     with pytest.raises(RuntimeError, match="Numéro bas introuvable"):
         detect_bottom_number(img)
@@ -107,7 +107,7 @@ def test_scale_align_scan_to_template(tmp_image, layout_json, tmp_path):
     deviations = []
     for c in centers[:10]:
         cx, cy = c["cx"], c["cy"]
-        new_cx, new_cy, bbox = find_box_center(aligned, cx, cy, roi_size=60)
+        new_cx, new_cy, bbox = find_box_qcm(aligned, cx, cy, roi_size=60)
         dx = abs(new_cx - cx)
         dy = abs(new_cy - cy)
         deviations.append(np.hypot(dx, dy))
@@ -179,6 +179,46 @@ def test_scale_align_scan_to_template_affine_m_none(monkeypatch, tmp_path):
     assert Path(result).exists(), "Le fallback getAffineTransform n’a pas produit de fichier."
     aligned = cv2.imdecode(np.fromfile(result, np.uint8), cv2.IMREAD_UNCHANGED)
     assert aligned is not None and aligned.shape[:2] == (1000, 2000)
+
+def test_scale_align_scan_to_template_no_template_no_pages(tmp_path):
+    img = np.full((50, 50, 3), 255, np.uint8)
+    scan_path = tmp_path / "scan.jpg"
+    cv2.imwrite(str(scan_path), img)
+
+    layout_path = tmp_path / "layout_no_template_pages.json"
+    with open(layout_path, "w", encoding="utf-8") as f:
+        json.dump({"foo": 42}, f)
+
+    with pytest.raises(KeyError):
+        scale_align_scan_to_template(str(scan_path), str(layout_path))
+
+
+def test_scale_align_scan_to_template_scan_none(tmp_path, monkeypatch):
+    scan_path = tmp_path / "broken.jpg"
+    scan_path.write_bytes(b"not an image at all")
+
+    layout_path = tmp_path / "layout_template.json"
+    layout = {
+        "template": {
+            "size": {"width": 100, "height": 50},
+            "gray_bar": {"x": 10, "y": 10, "w": 50, "h": 10},
+            "bottom_number": {"x": 10, "y": 30, "w": 50, "h": 10},
+        }
+    }
+    with open(layout_path, "w", encoding="utf-8") as f:
+        json.dump(layout, f)
+
+    monkeypatch.setattr(cv2, "imdecode", lambda *a, **kw: None)
+
+    with pytest.raises(FileNotFoundError):
+        scale_align_scan_to_template(str(scan_path), str(layout_path))
+
+def test_scale_align_scan_to_template_default_out_path(tmp_image, layout_json):
+    result = scale_align_scan_to_template(str(tmp_image), str(layout_json))
+    expected = tmp_image.with_name(tmp_image.stem + "_aligned.jpg")
+
+    assert Path(result) == expected
+    assert expected.exists()
 
 
 def test_missing_template_section(tmp_path):
